@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double Take — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>Double Take</h1>
+    <p class="tag">Two pictures. A handful of lies. Find every difference before the clock runs out.</p>
+  </header>
+  <div id="hud">
+    <div class="stat"><span class="label">Level</span><span id="levelName">—</span></div>
+    <div class="stat"><span class="label">Found</span><span id="foundCount">0 / 0</span></div>
+    <div class="stat"><span class="label">Time</span><span id="timer">0:00</span></div>
+    <div class="stat"><span class="label">Score</span><span id="score">0</span></div>
+    <div class="stat"><span class="label">Streak</span><span id="streak">×1</span></div>
+  </div>
+  <div id="stage">
+    <canvas id="board" width="1120" height="560"></canvas>
+    <div id="overlay"></div>
+  </div>
+  <div id="controls">
+    <div class="group" id="difficulty">
+      <button data-diff="easy">Easy · 5 diffs</button>
+      <button data-diff="normal" class="active">Normal · 7 diffs</button>
+      <button data-diff="hard">Hard · 10 diffs</button>
+    </div>
+    <div class="group">
+      <button id="hintBtn">Hint (3)</button>
+      <button id="restartBtn">Restart level</button>
+      <button id="nextBtn" disabled>Next level →</button>
+    </div>
+  </div>
+  <p id="message">Click a difference on either picture. Wrong clicks cost 5 seconds and break your streak.</p>
+  <footer>Six hand-built scenes · seeded so every restart shuffles the lies · no images, all drawn live on canvas · keys: H hint, R restart, Enter next</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
